@@ -1,0 +1,13 @@
+{
+  // For format details, see https://aka.ms/devcontainer.json.
+  // README: https://github.com/devcontainers/templates/tree/main/src/javascript-node
+  "name": "Node.js",
+  // Use a Dockerfile or Docker Compose file for a custom environment.
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:5-24-trixie"
+
+  // Add container features here, for example "features": {}.
+  // Forward app ports with "forwardPorts": [3000].
+  // Run setup commands with "postCreateCommand": "npm install".
+  // Configure editor settings under "customizations".
+  // Set "remoteUser": "root" to connect as root.
+}
